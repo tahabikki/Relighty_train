@@ -1,0 +1,12 @@
+.venv/
+
+dataset/*
+!dataset/.gitkeep
+
+checkpoints/*
+!checkpoints/.gitkeep
+
+Masking/weights/*
+!Masking/weights/.gitkeep
+
+*.pt

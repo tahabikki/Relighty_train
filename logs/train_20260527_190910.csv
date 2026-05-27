@@ -1,0 +1,1 @@
+epoch,train_loss,val_loss,best_loss,lr,grad_norm,time_sec,is_best
